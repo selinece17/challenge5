@@ -12,7 +12,7 @@ Splits a COMAP MCM/ICM math contest results CSV file into two normalized CSV fil
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/selinece17/challenge5.git
 cd your-repo-name
 ```
 
