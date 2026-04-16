@@ -13,7 +13,7 @@ Splits a COMAP MCM/ICM math contest results CSV file into two normalized CSV fil
 
 ```bash
 git clone https://github.com/selinece17/challenge5.git
-cd your-repo-name
+cd challenge5
 ```
 
 ### 2. Check your Python version
